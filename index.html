@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Younes El Hailoufi | Portafolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <button class="nav-btn active" onclick="changePage('home')"><i class="fas fa-user"></i> Sobre Mí</button>
+        <button class="nav-btn" onclick="changePage('estudios')"><i class="fas fa-graduation-cap"></i> Formación</button>
+        <button class="nav-btn" onclick="changePage('proyectos')"><i class="fas fa-briefcase"></i> Proyectos</button>
+    </div>
+</nav>
+
+<div class="container">
+
+    <div id="home" class="page active">
+        <header class="glass-card reveal text-center" style="text-align: center;">
+            <div class="profile-container">
+                <img src="foto_perfil.png" alt="Younes El Hailoufi" class="profile-img">
+            </div>
+            <h1>YOUNES EL HAILOUFI</h1>
+            <p style="font-size: 1.2rem; margin-top: 10px; font-weight: 500;">Técnico Hardware & Desarrollador Multiplataforma</p>
+            <div style="margin: 15px 0; color: var(--text-light); font-size: 0.95rem;">
+                <i class="fas fa-map-marker-alt"></i> La Canonja, 43110 | <i class="fas fa-envelope"></i> elhailoufiyounes342@gmail.com
+            </div>
+            <a href="CV_Younes_El_Hailoufi_Chemakha.pdf" class="btn-cv" download>
+                <i class="fas fa-file-pdf"></i> Descargar CV
+            </a>
+        </header>
+
+        <section class="glass-card reveal">
+            <h2><i class="fas fa-id-card"></i> Perfil Profesional</h2>
+            <p>
+                Técnico en telecomunicaciones con un sólido interés en el desarrollo de software. Actualmente, combino mis estudios en <strong>Desarrollo de Aplicaciones Multiplataforma (DAM)</strong> con experiencia práctica como freelancer en el sector informático.
+            </p>
+            <p>
+                Mi enfoque principal es aplicar mi base técnica en desarrollo de aplicaciones con mi creciente conocimiento en lenguajes de programación, hardware y redes para evolucionar en el ámbito profesional y personal.
+            </p>
+        </section>
+
+        <section class="glass-card reveal">
+            <h2><i class="fas fa-layer-group"></i> Habilidades Técnicas</h2>
+            
+            <div class="tech-category">
+                <h3><i class="fas fa-code"></i> Lenguajes</h3>
+                <div class="skills-grid">
+                    <div class="skill-tag">Python</div>
+                    <div class="skill-tag">Java</div>
+                    <div class="skill-tag">JavaScript</div>
+                    <div class="skill-tag">HTML & CSS</div>
+                    <div class="skill-tag">Flutter</div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3><i class="fas fa-database"></i> Bases de Datos</h3>
+                <div class="skills-grid">
+                    <div class="skill-tag">SQL (MariaDB)</div>
+                    <div class="skill-tag">NoSQL (MongoDB)</div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3><i class="fas fa-server"></i> IT & Infraestructura</h3>
+                <div class="skills-grid">
+                    <div class="skill-tag">Montaje de Equipos</div>
+                    <div class="skill-tag">Diagnóstico Hardware</div>
+                    <div class="skill-tag">Redes</div>
+                    <div class="skill-tag">Servidores</div>
+                    <div class="skill-tag">Electricidad & automatismos</div>
+                </div>
+            </div>
+
+            <div class="tech-category">
+                <h3><i class="fas fa-tools"></i> Herramientas</h3>
+                <div class="skills-grid">
+                    <div class="skill-tag">Git & GitHub</div>
+                    <div class="skill-tag">Firebase</div>
+                    <div class="skill-tag">Visual Studio</div>
+                    <div class="skill-tag">Visual Studio Code</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="estudios" class="page">
+        <section class="glass-card reveal">
+            <h2><i class="fas fa-university"></i> Educación</h2>
+            
+            <div class="timeline-item">
+                <h4>CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)</h4>
+                <span>Institut F. Vidal i Barraquer | 09/2025 - Actualidad</span>
+            </div>
+
+            <div class="timeline-item">
+                <h4>CFGM Técnico en Instalaciones de Telecomunicaciones</h4>
+                <span>Institut Pere Martell | 09/2023 - 05/2025</span>
+            </div>
+
+            <div class="timeline-item">
+                <h4>Educación Secundaria Obligatoria (ESO)</h4>
+                <span>INS Collblanc, La Canonja | 09/2019 - 06/2023</span>
+            </div>
+        </section>
+
+        <section class="glass-card reveal">
+            <h2><i class="fas fa-medal"></i> Certificaciones Extra</h2>
+            
+            <div style="margin-bottom: 30px;">
+                <div class="cert-header">
+                    <h4>Intel·ligència Artificial per a la ciutadania</h4>
+                    <span>Nota: 100.00%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-width="100%"></div>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 5px; color: var(--text-light);">Generalitat de Catalunya (13 de març 2026).</p>
+                <a href="certificat_cursIA_Younes_El_Hailoufi.pdf" class="btn-cert" download>
+                    <i class="fas fa-download"></i> Descargar Certificado
+                </a>
+            </div>
+
+            <div style="margin-bottom: 25px;">
+                <div class="cert-header">
+                    <h4>Ciberseguretat bàsica per a la ciutadania</h4>
+                    <span>Nota: 96.26%</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" data-width="96.26%"></div>
+                </div>
+                <p style="font-size: 0.9rem; margin-top: 5px; color: var(--text-light);">Generalitat de Catalunya (20 de febrer 2026).</p>
+                <a href="Certificat_dassoliment_del_curs_de_Ciberseguretat_Bsica_per_a_la_Ciutadania.pdf" class="btn-cert" download>
+                    <i class="fas fa-download"></i> Descargar Certificado
+                </a>
+            </div>
+        </section>
+        
+        <section class="glass-card reveal">
+            <h2><i class="fas fa-language"></i> Idiomas</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">Castellano (Nativo)</div>
+                <div class="skill-tag">Catalán (Avanzado)</div>
+                <div class="skill-tag">Árabe (Avanzado)</div>
+                <div class="skill-tag">Inglés (Intermedio)</div>
+            </div>
+        </section>
+    </div>
+
+    <div id="proyectos" class="page">
+        <section class="glass-card reveal" style="text-align: center; padding: 60px 20px;">
+            <i class="fas fa-laptop-code" style="font-size: 4rem; color: var(--text-main); opacity: 0.8; margin-bottom: 20px;"></i>
+            <h2>Galería de Proyectos</h2>
+            <p style="margin-bottom: 30px;">Sección en construcción. Aquí publicaré mis proyectos de desarrollo muy pronto.</p>
+            
+            <p style="font-size: 0.95rem; color: var(--text-light); margin-bottom: 15px;">Mientras tanto, puedes ver mis proyectos y repositorios activos directamente en mi perfil:</p>
+            <a href="https://github.com/yuns-el" target="_blank" class="btn-cv">
+                <i class="fab fa-github"></i> Visitar mi GitHub
+            </a>
+        </section>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
